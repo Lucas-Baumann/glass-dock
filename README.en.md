@@ -70,7 +70,7 @@ A welcome screen sets up the dock with you, step by step. Everything you touch c
 <details>
 <summary><b>Does it touch my data?</b></summary>
 <br>
-No. No account, no ads, nothing personal is sent. The dock checks for updates on this page and sends an anonymous counter (how many PCs use it). Everything is explained in <a href="SECURITY.md">SECURITY.md</a>.
+No. No account, no ads, nothing personal is sent. The dock checks for updates on this page and sends an anonymous counter (how many PCs use it). If you turn on lyrics or music videos, it sends the song's title and artist to find them. Everything is explained in <a href="SECURITY.md">SECURITY.md</a>.
 </details>
 
 <details>
