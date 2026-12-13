@@ -10,6 +10,7 @@ Chaque version de l'installeur est analysée par environ 70 antivirus sur VirusT
 
 | Version | Résultat | Empreinte SHA-256 de `Glass-Dock-Setup.exe` |
 |---|---|---|
+| 2.0.0 | ✅ [0 détection](https://www.virustotal.com/gui/file/c5f022dd16bc554495eaa80351675f69e3ecf829b4a084540f62ad59eb80036c/detection) | `C5F022DD16BC554495EAA80351675F69E3ECF829B4A084540F62AD59EB80036C` |
 | 1.3.1 | ✅ [0 détection](https://www.virustotal.com/gui/file/7d28f87ffe22426219d1eb47f90669e3555dab94a47428dd1f98b489da5a9af7/detection) | `7D28F87FFE22426219D1EB47F90669E3555DAB94A47428DD1F98B489DA5A9AF7` |
 | 1.3.0 | ✅ [0 détection](https://www.virustotal.com/gui/file/223fb2f0134c5b150056c14a856c136eb1d892b3e824ad552f5904f1949b783f/detection) | `223FB2F0134C5B150056C14A856C136EB1D892B3E824AD552F5904F1949B783F` |
 | 1.2.7 | ✅ [0 détection](https://www.virustotal.com/gui/file/b65328bebc6bd0cca0517ddeb9c9d836ea7a590fffba8c54227763c0c3b3dec6/detection) | `B65328BEBC6BD0CCA0517DDEB9C9D836EA7A590FFFBA8C54227763C0C3B3DEC6` |
@@ -27,12 +28,22 @@ Chaque version de l'installeur est analysée par environ 70 antivirus sur VirusT
 - Il lit, **sur ton PC seulement** : la liste de tes apps et fenêtres ouvertes, les infos de ton téléphone données par Phone Link, et le son de SteelSeries Sonar si tu l'as.
 - **Verre liquide** (depuis la 1.3.0) : pour dessiner ce qu'on voit à travers le verre, il capture l'image de l'écran et des fenêtres qui sont derrière lui. Ces images restent dans la mémoire de ton PC, le temps de l'affichage : elles ne sont **jamais enregistrées ni envoyées**.
 - Il garde dans son dossier de réglages, sur ton PC seulement : tes réglages, une copie réduite de ton fond d'écran, et un petit journal technique des clics sur le dock, pour trouver les bugs. Rien de tout ça n'est envoyé.
-- **Compteur anonyme** (depuis la 1.3.1) : pour savoir combien de PC utilisent le dock, s'ils reviennent et quoi améliorer, il envoie au service Aptabase : « ce PC est actif » (une fois par jour, par semaine et par mois), « nouveau PC », « PC revenu » (2e jour), « PC fidèle » (7e jour) et « mise à jour installée », et quelles parties du dock ont été ouvertes dans la semaine (menu des apps, contrôle, musique, calendrier, réglages, minuteur, appel). Une fois par jour, il ajoute un résumé de la configuration en grosses catégories : les réglages choisis dans le dock (couleur, verre, taille des icônes, etc.) et le nombre d'apps épinglées, jamais leurs noms. Rien sur les pièces de ton PC. Avec chaque envoi : version du dock, langue, version de Windows et un identifiant tiré au hasard à chaque lancement, jamais enregistré. Aptabase en déduit le pays et la région. Il n'y a **aucun numéro permanent** qui te suit d'un jour à l'autre, et aucune donnée personnelle : pas de compte, pas de nom, pas de liste d'apps, pas de fichiers, aucune frappe clavier. Pour ne rien envoyer du tout : crée un fichier vide nommé `pas-de-stats.txt` dans le dossier `%APPDATA%\glass-dock`.
+- **Compteur anonyme** (depuis la 1.3.1) : pour savoir combien de PC utilisent le dock, s'ils reviennent et quoi améliorer, il envoie au service Aptabase : « ce PC est actif » (une fois par jour, par semaine et par mois), « nouveau PC », « PC revenu » (2e jour), « PC fidèle » (7e jour) et « mise à jour installée », et quelles parties du dock ont été ouvertes dans la semaine (menu des apps, contrôle, musique, calendrier, réglages, minuteur, appel, scène musicale). Depuis la 2.0.0, il dit aussi quand tu quittes le dock et quand tu le désinstalles, avec seulement le nombre de jours d'utilisation en tranches (1, 2-6, 7-29, 30 et plus). Une fois par jour, il ajoute un résumé de la configuration en grosses catégories : les réglages choisis dans le dock (couleur, verre, taille des icônes, etc.) et le nombre d'apps épinglées, jamais leurs noms. Rien sur les pièces de ton PC. Avec chaque envoi : version du dock, langue, version de Windows et un identifiant tiré au hasard à chaque lancement, jamais enregistré. Aptabase en déduit le pays et la région. Il n'y a **aucun numéro permanent** qui te suit d'un jour à l'autre, et aucune donnée personnelle : pas de compte, pas de nom, pas de liste d'apps, pas de fichiers, aucune frappe clavier. Pour ne rien envoyer du tout : crée un fichier vide nommé `pas-de-stats.txt` dans le dossier `%APPDATA%\glass-dock`.
+
+Depuis la 2.0.0, pour la musique :
+
+- **Paroles** (éteintes au départ) : si tu les allumes, le titre, l'artiste et la durée du morceau sont envoyés à lrclib.net pour trouver les paroles.
+- **Clips vidéo** (éteints au départ) : si tu les allumes, le titre et l'artiste sont envoyés à YouTube pour chercher le clip officiel, qui joue ensuite dans le lecteur intégré de YouTube. Comme sur n'importe quel site avec une vidéo YouTube, Google voit alors ton adresse IP et garde ses données de lecture dans le dossier de réglages du dock. Aucune vidéo n'est enregistrée par le dock.
+- **Playlists** : quand tu cliques « + », le dock lit le lien que tu as copié (jamais à un autre moment) et demande à Spotify (open.spotify.com) le nom et l'image publics de cette playlist. Aucun compte, aucun mot de passe. Tes playlists et tes chansons récentes restent dans le dossier de réglages du dock.
+- **Son** : pour caler le clip et la lumière, le dock mesure le son qui sort de ton PC. Rien n'est enregistré ni envoyé, jamais le micro.
+
+Et aussi :
+
 - Il se lance avec Windows. Tu peux l'enlever dans les réglages du dock.
 
 ### Ce que Glass Dock ne fait pas
 
-- **Rien de personnel n'est envoyé** : pas de nom, pas de fichiers, pas de ce que tu tapes, pas de pub. Ses seules connexions Internet sont le compteur anonyme ci-dessus et la vérification des mises à jour sur cette page GitHub.
+- **Rien de personnel n'est envoyé** : pas de nom, pas de fichiers, pas de ce que tu tapes, pas de pub. Ses seules connexions Internet sont le compteur anonyme, la vérification des mises à jour sur cette page GitHub et, seulement si tu les utilises, les paroles, les clips et les playlists décrits ci-dessus.
 - **Pas besoin d'administrateur** : il s'installe seulement pour ton utilisateur.
 - Il ne touche à aucun fichier personnel.
 
@@ -58,6 +69,7 @@ Every installer release is scanned by about 70 antivirus engines on VirusTotal.
 
 | Version | Result | SHA-256 of `Glass-Dock-Setup.exe` |
 |---|---|---|
+| 2.0.0 | ✅ [0 detections](https://www.virustotal.com/gui/file/c5f022dd16bc554495eaa80351675f69e3ecf829b4a084540f62ad59eb80036c/detection) | `C5F022DD16BC554495EAA80351675F69E3ECF829B4A084540F62AD59EB80036C` |
 | 1.3.1 | ✅ [0 detections](https://www.virustotal.com/gui/file/7d28f87ffe22426219d1eb47f90669e3555dab94a47428dd1f98b489da5a9af7/detection) | `7D28F87FFE22426219D1EB47F90669E3555DAB94A47428DD1F98B489DA5A9AF7` |
 | 1.3.0 | ✅ [0 detections](https://www.virustotal.com/gui/file/223fb2f0134c5b150056c14a856c136eb1d892b3e824ad552f5904f1949b783f/detection) | `223FB2F0134C5B150056C14A856C136EB1D892B3E824AD552F5904F1949B783F` |
 | 1.2.7 | ✅ [0 detections](https://www.virustotal.com/gui/file/b65328bebc6bd0cca0517ddeb9c9d836ea7a590fffba8c54227763c0c3b3dec6/detection) | `B65328BEBC6BD0CCA0517DDEB9C9D836EA7A590FFFBA8C54227763C0C3B3DEC6` |
@@ -75,12 +87,22 @@ Every installer release is scanned by about 70 antivirus engines on VirusTotal.
 - It reads, **on your PC only**: your apps and open windows, your phone info provided by Phone Link, and SteelSeries Sonar audio if you have it.
 - **Liquid glass** (since 1.3.0): to draw what you see through the glass, it captures the image of the screen and of the windows behind it. These images stay in your PC's memory while they are displayed: they are **never saved or sent**.
 - It keeps in its settings folder, on your PC only: your settings, a reduced copy of your wallpaper, and a small technical log of clicks on the dock, used to find bugs. None of it is sent.
-- **Anonymous counter** (since 1.3.1): to know how many PCs use the dock, whether they come back and what to improve, it sends to the Aptabase service: "this PC is active" (once a day, a week and a month), "new PC", "PC came back" (2nd day), "regular PC" (7th day) and "update installed", and which parts of the dock were opened during the week (app menu, control center, music, calendar, settings, timer, call). Once a day it adds a summary of the configuration in broad categories: the settings chosen in the dock (color, glass, icon size, etc.) and the number of pinned apps, never their names. Nothing about your PC's hardware. With each message: dock version, language, Windows version and a random ID drawn at each launch, never saved. Aptabase derives the country and region from it. There is **no permanent number** following you from one day to the next, and no personal data: no account, no name, no app list, no files, no keystrokes. To send nothing at all: create an empty file named `pas-de-stats.txt` in the `%APPDATA%\glass-dock` folder.
+- **Anonymous counter** (since 1.3.1): to know how many PCs use the dock, whether they come back and what to improve, it sends to the Aptabase service: "this PC is active" (once a day, a week and a month), "new PC", "PC came back" (2nd day), "regular PC" (7th day) and "update installed", and which parts of the dock were opened during the week (app menu, control center, music, calendar, settings, timer, call, music scene). Since 2.0.0, it also says when you quit the dock and when you uninstall it, with only the number of days of use in ranges (1, 2-6, 7-29, 30 and more). Once a day it adds a summary of the configuration in broad categories: the settings chosen in the dock (color, glass, icon size, etc.) and the number of pinned apps, never their names. Nothing about your PC's hardware. With each message: dock version, language, Windows version and a random ID drawn at each launch, never saved. Aptabase derives the country and region from it. There is **no permanent number** following you from one day to the next, and no personal data: no account, no name, no app list, no files, no keystrokes. To send nothing at all: create an empty file named `pas-de-stats.txt` in the `%APPDATA%\glass-dock` folder.
+
+Since 2.0.0, for music:
+
+- **Lyrics** (off by default): if you turn them on, the song's title, artist and length are sent to lrclib.net to find the lyrics.
+- **Music videos** (off by default): if you turn them on, the title and artist are sent to YouTube to look for the official video, which then plays in YouTube's embedded player. As on any site with a YouTube video, Google then sees your IP address and keeps its playback data in the dock's settings folder. The dock doesn't save any video.
+- **Playlists**: when you click "+", the dock reads the link you copied (never at any other time) and asks Spotify (open.spotify.com) for that playlist's public name and picture. No account, no password. Your playlists and recent songs stay in the dock's settings folder.
+- **Sound**: to sync the video and the light, the dock measures the sound coming out of your PC. Nothing is recorded or sent, and the microphone is never used.
+
+And also:
+
 - It starts with Windows. You can turn this off in the dock's settings.
 
 ### What Glass Dock doesn't do
 
-- **No personal data sent**: no name, no files, no keystrokes, no ads. Its only internet connections are the anonymous counter above and the update check on this GitHub page.
+- **No personal data sent**: no name, no files, no keystrokes, no ads. Its only internet connections are the anonymous counter, the update check on this GitHub page and, only if you use them, the lyrics, videos and playlists described above.
 - **No administrator rights needed**: it installs for your user only.
 - It doesn't touch any personal files.
 
