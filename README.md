@@ -70,7 +70,7 @@ Un accueil qui règle le dock avec toi, étape par étape. Tout ce que tu touche
 <details>
 <summary><b>Est-ce que ça touche à mes données ?</b></summary>
 <br>
-Non. Pas de compte, pas de pub, rien de personnel n'est envoyé. Le dock vérifie les mises à jour sur cette page et envoie un compteur anonyme (combien de PC l'utilisent). Tout est expliqué dans <a href="SECURITY.md">SECURITY.md</a>.
+Non. Pas de compte, pas de pub, rien de personnel n'est envoyé. Le dock vérifie les mises à jour sur cette page et envoie un compteur anonyme (combien de PC l'utilisent). Si tu allumes les paroles ou les clips, il envoie le titre et l'artiste de la chanson pour les trouver. Tout est expliqué dans <a href="SECURITY.md">SECURITY.md</a>.
 </details>
 
 <details>
