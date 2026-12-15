@@ -32,8 +32,8 @@ Chaque version de l'installeur est analysée par environ 70 antivirus sur VirusT
 
 Depuis la 2.0.0, pour la musique :
 
-- **Paroles** (éteintes au départ) : si tu les allumes, le titre, l'artiste et la durée du morceau sont envoyés à lrclib.net pour trouver les paroles.
-- **Clips vidéo** (éteints au départ) : si tu les allumes, le titre et l'artiste sont envoyés à YouTube pour chercher le clip officiel, qui joue ensuite dans le lecteur intégré de YouTube. Comme sur n'importe quel site avec une vidéo YouTube, Google voit alors ton adresse IP et garde ses données de lecture dans le dossier de réglages du dock. Aucune vidéo n'est enregistrée par le dock.
+- **Paroles** (allumées au départ depuis la 2.0.1, utilisées seulement quand tu ouvres la scène musicale ; tu peux les éteindre dans les réglages) : le titre, l'artiste et la durée du morceau sont envoyés à lrclib.net pour trouver les paroles. Depuis la 2.0.1, pour avoir l'heure exacte de chaque mot, le dock télécharge aussi une fois par semaine la liste publique de chansons [AMLL TTML DB](https://github.com/amll-dev/amll-ttml-db) sur GitHub. Il cherche dedans sur ton PC ; si ta chanson y est, il demande son fichier à GitHub.
+- **Clips vidéo** (allumés au départ depuis la 2.0.1, utilisés seulement quand tu ouvres la scène musicale ; tu peux les éteindre dans les réglages) : le titre et l'artiste sont envoyés à YouTube pour chercher le clip officiel, qui joue ensuite dans le lecteur intégré de YouTube. Comme sur n'importe quel site avec une vidéo YouTube, Google voit alors ton adresse IP et garde ses données de lecture dans le dossier de réglages du dock. Aucune vidéo n'est enregistrée par le dock.
 - **Playlists** : quand tu cliques « + », le dock lit le lien que tu as copié (jamais à un autre moment) et demande à Spotify (open.spotify.com) le nom et l'image publics de cette playlist. Aucun compte, aucun mot de passe. Tes playlists et tes chansons récentes restent dans le dossier de réglages du dock.
 - **Son** : pour caler le clip et la lumière, le dock mesure le son qui sort de ton PC. Rien n'est enregistré ni envoyé, jamais le micro.
 
@@ -91,8 +91,8 @@ Every installer release is scanned by about 70 antivirus engines on VirusTotal.
 
 Since 2.0.0, for music:
 
-- **Lyrics** (off by default): if you turn them on, the song's title, artist and length are sent to lrclib.net to find the lyrics.
-- **Music videos** (off by default): if you turn them on, the title and artist are sent to YouTube to look for the official video, which then plays in YouTube's embedded player. As on any site with a YouTube video, Google then sees your IP address and keeps its playback data in the dock's settings folder. The dock doesn't save any video.
+- **Lyrics** (on by default since 2.0.1, used only when you open the music scene; you can turn them off in the settings): the song's title, artist and length are sent to lrclib.net to find the lyrics. Since 2.0.1, to know the exact time of each word, the dock also downloads the public song list [AMLL TTML DB](https://github.com/amll-dev/amll-ttml-db) from GitHub once a week. It searches that list on your PC; if your song is in it, it asks GitHub for its file.
+- **Music videos** (on by default since 2.0.1, used only when you open the music scene; you can turn them off in the settings): the title and artist are sent to YouTube to look for the official video, which then plays in YouTube's embedded player. As on any site with a YouTube video, Google then sees your IP address and keeps its playback data in the dock's settings folder. The dock doesn't save any video.
 - **Playlists**: when you click "+", the dock reads the link you copied (never at any other time) and asks Spotify (open.spotify.com) for that playlist's public name and picture. No account, no password. Your playlists and recent songs stay in the dock's settings folder.
 - **Sound**: to sync the video and the light, the dock measures the sound coming out of your PC. Nothing is recorded or sent, and the microphone is never used.
 
