@@ -65,6 +65,10 @@ Un accueil qui règle le dock avec toi, étape par étape. Tout ce que tu touche
 
 > Windows peut afficher « Windows a protégé votre ordinateur » : c'est normal pour une app indépendante pas encore signée. Clique **Informations complémentaires**, puis **Exécuter quand même**. Le fichier est vérifié sur VirusTotal à chaque version : voir [SECURITY.md](SECURITY.md).
 
+> **Attention aux copies.** Glass Dock est gratuit et se télécharge seulement ici, sur GitHub. Une autre app du même nom est vendue sur le Microsoft Store : ce n'est pas moi.
+>
+> *Glass Dock is free and only available here on GitHub. Another app with the same name is sold on the Microsoft Store: it's not mine.*
+
 ## Questions
 
 <details>
